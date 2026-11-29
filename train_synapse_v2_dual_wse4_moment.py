@@ -21,7 +21,7 @@ from geometry_supervision_wse4 import supervision_signature
 from models.vmunet.vmunetv2_dual_encoder_wse4_moment import VMUNetV2 as VMUNetV2Dual
 
 import sys
-from utils_synapse_moment import *
+from utils import *
 from config_setting_synapse_v2_dual_wse4_moment import setting_config
 
 import warnings
