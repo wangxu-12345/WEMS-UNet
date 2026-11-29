@@ -5,6 +5,12 @@ The running environment and steps are being organized.
   being organized.
 2.Prepare the pre_trained weights
   being organized. 
+
+
+
+
+
+  
 3.Prepare the dataset
 Synapse datasets
 For the Synapse dataset, you could follow [Swin-UNet](https://github.com/HuCaoFighting/Swin-Unet) to download the dataset, or you could download them from [Baidu](https://pan.baidu.com/share/init?surl=GMZE1KwODTnYLbsCspos9A&pwd=61w7).
