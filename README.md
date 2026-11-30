@@ -109,7 +109,8 @@ If your GPU image already provides CUDA Toolkit 11.8, `gcc-11`, and `g++-11`, sk
 
 
   
-3.Prepare the dataset
+### 3.Prepare the dataset
+
 Synapse datasets
 For the Synapse dataset, you could follow [Swin-UNet](https://github.com/HuCaoFighting/Swin-Unet) to download the dataset, or you could download them from [Baidu](https://pan.baidu.com/share/init?surl=GMZE1KwODTnYLbsCspos9A&pwd=61w7).
 
