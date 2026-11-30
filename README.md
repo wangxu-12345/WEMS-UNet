@@ -1,7 +1,7 @@
 # WEMS-UNet
 The  steps are being organized.
 
-1.Main Environments
+### 1.Main Environments
  ## Installation
 
 The WEMS-UNet experiments used Python 3.8.20, PyTorch 2.0.0, and CUDA 11.8 on an NVIDIA GeForce RTX 4090 D GPU. The instructions below use Ubuntu 22.04 as an example.
